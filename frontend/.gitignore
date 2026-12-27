@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.env
+
+# Machine Learning
+*.joblib
+*.pkl
+
+# React / Node
+node_modules/
+dist/
+
+# Build and cache
+.vite/
+.next/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
